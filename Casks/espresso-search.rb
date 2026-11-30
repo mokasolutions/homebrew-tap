@@ -1,6 +1,6 @@
 cask "espresso-search" do
-  version "0.2.1"
-  sha256 "e78ef0128e89d582ee61af466e204bafa445d4aa89e9ab7f5c1c7447350116a0"
+  version "0.2.2"
+  sha256 "6df2ecbc7cd619efdbda3b217efec31114f8d61b9ca2a4651d47dca19b776a1d"
 
   url "https://updates.espressoformac.com/Espresso-#{version}.dmg"
   name "Espresso"
